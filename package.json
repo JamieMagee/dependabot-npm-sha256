@@ -7,6 +7,6 @@
     "test": "node --test"
   },
   "dependencies": {
-    "is-number": "6.0.0"
+    "is-number": "7.0.0"
   }
 }
